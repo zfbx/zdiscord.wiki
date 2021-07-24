@@ -5,6 +5,12 @@
 
 [Setup Guide](https://github.com/zfbx/zdiscord/wiki/Setup) | [Frequently Asked Questions](https://github.com/zfbx/zdiscord/wiki/FAQ)
 
+## About
+
+This resource was built to be a better alternative to other whitelist options out there opening up the abilities to do a whole lot more like running commands to moderate or help people in the server without actually loading in to the game yourself. Powered by [nodejs](https://nodejs.org/en/) and the [eris](https://abal.moe/Eris/) discord library this resource is fairly light and quite powerful. The resource doesn't require external hardware or server resources and should work on any platform where you host your fivem server itself as it's just another fivem resource.
+
+Setup is fairly easy, just throw in a bot token, put a few IDs in and run the server, but if you need more help there's a [Setup Guide](https://github.com/zfbx/zdiscord/wiki/Setup) that goes into much more detail for the whole process. If you have any problems there's also the [FAQ](https://github.com/zfbx/zdiscord/wiki/FAQ) section that has a lot of common problems already solved
+
 ## Features
 
 - Completely standalone, no dependencies or need for running external applications
