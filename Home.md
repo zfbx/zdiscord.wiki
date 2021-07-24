@@ -3,7 +3,7 @@
 [![Sub on Patreon](https://img.shields.io/badge/Support-Patreon-%23FF424D?style=for-the-badge&logo=patreon)](https://www.patreon.com/zfbx)
 
 
-[Setup Guide](https://github.com/zfbx/zdiscord/wiki/Setup-Guide) | [Frequently Asked Questions](https://github.com/zfbx/zdiscord/wiki/FAQ)
+[Setup Guide](https://github.com/zfbx/zdiscord/wiki/Setup) | [Frequently Asked Questions](https://github.com/zfbx/zdiscord/wiki/FAQ)
 
 ## Features
 
