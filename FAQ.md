@@ -30,7 +30,7 @@ I could write out a long tutorial on this but discord beat me to it: [Discord ID
 ## Console is giving an error of "Disallowed intent specified"
 
 Go back to step 4 in the first FAQ to solve that error as the bot needs `Presence Intent` and `Server Members Intent`
-
+![chrome_wbqEgJ959W](https://user-images.githubusercontent.com/1414927/136641364-6f24fe87-9af4-4965-b6df-c761b9139382.png)
 
 ***
 
