@@ -1,4 +1,4 @@
-# FAQ
+This is where you'll find a handful of frequently asked question (FAQ) Please check these before submitting tickets or contacting zfbx
 
 ## How do I get my discord server ID, channel ID or Role IDs?
 
